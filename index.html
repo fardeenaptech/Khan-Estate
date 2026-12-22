@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khan Estate — Homes, apartments and plots</title>
+<meta name="description" content="Khan Estate helps you buy and rent houses, apartments, plots and offices with clear pricing and honest advice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<header id="site-header"></header>
+<main>
+
+<section class="hero">
+  <img src="images/hero.jpg" alt="Modern villa at dusk">
+  <div class="wrap hero-in">
+    <p class="eyebrow">Khan Estate</p>
+    <h1>Find the place<br>you will call <em>home</em>.</h1>
+    <p class="lead">Houses, apartments, plots and offices — with clear prices and people who pick up the phone.</p>
+    <form class="finder" id="finder">
+      <label>I want to<select name="deal"><option>Buy</option><option>Rent</option></select></label>
+      <label>Property type<select name="type"><option value="All">Any type</option><option>House</option><option>Apartment</option><option>Plot</option><option>Commercial</option></select></label>
+      <label>Area or name<input name="q" placeholder="e.g. Downtown"></label>
+      <button class="btn">Search</button>
+    </form>
+  </div>
+</section>
+<section class="stats wrap">
+  <div class="reveal"><b data-count="1200">0</b><span>Properties sold</span></div>
+  <div class="reveal"><b data-count="15">0</b><span>Years of experience</span></div>
+  <div class="reveal"><b data-count="98">0</b><span>% happy clients</span></div>
+  <div class="reveal"><b data-count="40">0</b><span>Trusted agents</span></div>
+</section>
+<section class="wrap section">
+  <div class="head"><div><p class="eyebrow">Handpicked</p><h2>Featured properties</h2></div><a class="more" href="properties.html">View all properties →</a></div>
+  <div class="grid" id="featured"></div>
+</section>
+<section class="band">
+  <div class="wrap section">
+    <p class="eyebrow">How it works</p><h2>Three simple steps</h2>
+    <div class="steps">
+      <div class="reveal"><i>01</i><h3>Tell us what you need</h3><p>Budget, area and the life you want to live there. We listen first.</p></div>
+      <div class="reveal"><i>02</i><h3>Visit the shortlist</h3><p>We arrange viewings of only the properties that truly fit.</p></div>
+      <div class="reveal"><i>03</i><h3>Move in with confidence</h3><p>We handle paperwork, checks and handover from start to finish.</p></div>
+    </div>
+  </div>
+</section>
+<section class="wrap section quotes">
+  <p class="eyebrow">Kind words</p><h2>What our clients say</h2>
+  <div class="quote-box"><blockquote id="quote"></blockquote><p id="quote-by"></p>
+  <div class="dots" id="dots"></div></div>
+</section>
+<section class="cta"><div class="wrap"><h2>Thinking of selling or renting out?</h2><p>Get a free, no-pressure valuation of your property.</p><a class="btn light" href="contact.html">Talk to an agent</a></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
