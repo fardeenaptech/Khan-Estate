@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Khan Estate</title>
+<meta name="description" content="Get in touch with Khan Estate to buy, rent or sell a property.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<header id="site-header"></header>
+<main>
+
+<section class="page-head"><div class="wrap"><p class="eyebrow">Contact</p><h1>Let us find your next address</h1></div></section>
+<section class="wrap section split top">
+  <div><h2>Talk to us</h2><p>Call, email or send the form and an agent will get back to you.</p>
+    <ul class="contact-list" id="contact-info"></ul>
+    <h3>Common questions</h3>
+    <div class="faq">
+      <details><summary>Do you charge buyers a fee?</summary><p>Our fee is agreed in writing before any viewing, so there are no surprises.</p></details>
+      <details><summary>Can you help with home financing?</summary><p>Yes. We can introduce you to banks and help you prepare the paperwork.</p></details>
+      <details><summary>How do I list my property?</summary><p>Send us the details through the form and we will arrange a free valuation visit.</p></details>
+    </div></div>
+  <form class="form" id="contact-form" novalidate>
+    <label>Full name<input name="name" required></label>
+    <label>Email<input name="email" type="email" required></label>
+    <label>Phone<input name="phone" required></label>
+    <label>I am interested in<select name="topic"><option>Buying</option><option>Renting</option><option>Selling my property</option><option>Something else</option></select></label>
+    <label>Message<textarea name="message" rows="4" required></textarea></label>
+    <p class="warn" id="form-msg" hidden></p>
+    <button class="btn wide">Send message</button>
+    <small>This opens your email app with the message ready to send.</small>
+  </form>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

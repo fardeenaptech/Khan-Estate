@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Properties — Khan Estate</title>
+<meta name="description" content="Browse houses, apartments, plots and offices for sale and rent, with prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="properties">
+<header id="site-header"></header>
+<main>
+
+<section class="page-head"><div class="wrap"><p class="eyebrow">Listings</p><h1>Properties for sale and rent</h1></div></section>
+<section class="wrap section tight">
+  <div class="toolbar">
+    <div class="seg" id="deal"><button data-v="All">All</button><button data-v="Buy">Buy</button><button data-v="Rent">Rent</button></div>
+    <select id="type" aria-label="Property type"><option value="All">Any type</option><option>House</option><option>Apartment</option><option>Plot</option><option>Commercial</option></select>
+    <select id="beds" aria-label="Bedrooms"><option value="0">Any beds</option><option value="1">1+ beds</option><option value="3">3+ beds</option><option value="5">5+ beds</option></select>
+    <input id="q" placeholder="Search area or name" aria-label="Search">
+    <select id="sort" aria-label="Sort"><option value="">Sort: Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+    <label class="saved-only"><input type="checkbox" id="saved"> Saved only</label>
+  </div>
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
